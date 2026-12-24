@@ -2,8 +2,10 @@
 <script setup>
   import { ref , onMounted } from 'vue'
   import axios from 'axios'
-  const API_BASE = import.meta.env.VITE_API_BASE;
-  const API_PATH = import.meta.env.VITE_API_PATH; 
+  // const API_BASE = import.meta.env.VITE_API_BASE;
+  // const API_PATH = import.meta.env.VITE_API_PATH; 
+  const API_BASE = `https://ec-course-api.hexschool.io/v2`
+  const API_PATH = 'rogerchen0627'
 
   // 是否有授權,預設未取得
   const isAuth = ref(false)
