@@ -49,9 +49,9 @@
         .find((row) => row.startsWith("hexToken"))
         ?.split("=")[1];
 
+        // 不太理解
       if(!token) true
       axios.defaults.headers.common['Authorization'] = token;
-      // 不太理解
       await axios.post(`${API_BASE}/api/user/check`)
       await getProducts()
       isAuth.value = true
